@@ -1,0 +1,18 @@
+Studio: Tuftwing, a small independent game studio
+Website: https://tuftwing.github.io/
+Contact: tuftwing.support@gmail.com
+
+Name: Perch Pop
+Kind: Puzzle game for phones, played upright with one thumb
+Platform: Android
+State: In development for Android
+Price: The public version will be free to play, with ads between some rounds, which you can remove for good with one purchase, and optional seed packs.
+Languages: العربية, Deutsch, English, Español, Français, Italiano, Nederlands, Polski
+Page: https://tuftwing.github.io/perch-pop/
+
+Perch Pop is a calm puzzle game about felt birds. Players tap birds off a crowded board, and each one flies the way it faces to the wire of its colour. Three of a colour fly home together.
+
+The game has four worlds, from the Meadow to the Pine Forest, and no time limit. Sleeping birds and eggs change how a round has to be planned. Hats, boards and felt portraits can be collected. It is available in eight languages, with Arabic running from right to left.
+
+Pictures and facts for articles, videos and streams. You may use them to write or talk about us and our games.
+Please leave some space around the logo, and do not recolour, stretch or decorate it.

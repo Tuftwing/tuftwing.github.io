@@ -1,0 +1,1 @@
+{"name": "Tuftwing", "short_name": "Tuftwing", "icons": [{"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}], "background_color": "#FFF3DF", "theme_color": "#17343A", "display": "browser", "start_url": "./"}
