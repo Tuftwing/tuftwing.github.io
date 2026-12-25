@@ -28,7 +28,11 @@
       new IntersectionObserver(function (entries) { loop.seen = entries[entries.length - 1].isIntersecting; loop.update(); }, { threshold: 0.35 }).observe(video);
     }
   });
-  document.querySelectorAll("video.film").forEach(function (film) {
-    film.addEventListener("play", function () { loops.forEach(function (loop) { loop.video.pause(); }); });
+  var films = document.querySelectorAll("video.film");   // only one thing with sound at a time
+  films.forEach(function (film) {
+    film.addEventListener("play", function () {
+      loops.forEach(function (loop) { loop.video.pause(); });
+      films.forEach(function (other) { if (other !== film) { other.pause(); } });
+    });
   });
 })();
