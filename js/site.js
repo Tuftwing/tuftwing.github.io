@@ -29,6 +29,7 @@
     }
   });
   var films = document.querySelectorAll("video.film");   // only one thing with sound at a time
+  addEventListener("resize", function () { films.forEach(function (film) { if (!film.getClientRects().length) { film.pause(); } }); });   // the trailer has a tall and a wide version
   films.forEach(function (film) {
     film.addEventListener("play", function () {
       loops.forEach(function (loop) { loop.video.pause(); });
