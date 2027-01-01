@@ -5,7 +5,7 @@ Contact: tuftwing.support@gmail.com
 Name: Perch Pop
 Kind: Puzzle game for phones, played upright with one thumb
 Platform: Android
-State: In development for Android
+State: In testing on Android
 Price: The public version will be free to play, with ads between some rounds, which you can remove for good with one purchase, and optional seed packs.
 Languages: العربية, Deutsch, English, Español, Français, Italiano, Nederlands, Polski
 Page: https://tuftwing.github.io/perch-pop/
