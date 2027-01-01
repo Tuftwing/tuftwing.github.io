@@ -14,5 +14,17 @@ Perch Pop is a calm puzzle game about felt birds. Players tap birds off a crowde
 
 The game has four worlds, from the Meadow to the Pine Forest, and no time limit. Sleeping birds and eggs change how a round has to be planned. Hats, boards and felt portraits can be collected. It is available in eight languages, with Arabic running from right to left.
 
+Name: Basil Bay
+Kind: Shop game for phones, played upright with one thumb
+Platform: Android
+State: In development for Android
+Price: The test version is free, with no ads and nothing to buy.
+Languages: العربية, Deutsch, English, Français
+Page: https://tuftwing.github.io/basil-bay/
+
+Basil Bay is a game about a small pizza shop by the sea. Players run with one thumb, bake, carry and serve, and open the shop up corner by corner.
+
+It starts with one oven, one counter and a closed door. A dining hall, a garden with a fountain, a pick-up lane for cars and a terrace follow. A cashier, a chef and a cleaning robot with cat ears join the crew. The test version has six levels, in Arabic, English, French and German.
+
 Pictures and facts for articles, videos and streams. You may use them to write or talk about us and our games.
 Please leave some space around the logo, and do not recolour, stretch or decorate it.
